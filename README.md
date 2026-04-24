@@ -28,10 +28,12 @@
    git clone [https://github.com/your-username/Meme-Downloader-Bot.git](https://github.com/your-username/Meme-Downloader-Bot.git)
 
 2. تثبيت المكتبات اللازمة:
-pip install python-telegram-bot yt-dlp nest_asyncio
+   ```bash
+   pip install python-telegram-bot yt-dlp nest_asyncio
 
 3.ضع التوكن الخاص بك في متغير TOKEN داخل الكود.
 
 4. ابدأ تشغيل البوت:
-python bot.py
+   ```bash
+   python bot.py
 
